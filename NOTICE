@@ -1,0 +1,22 @@
+DeblurSplat research implementation
+
+This source tree reorganizes the authors' experimental implementation, which
+built on BAD-Gaussians, InstantSplat, gsplat and the original 3D Gaussian
+Splatting method. Changes include the DUSt3R adapter, event preprocessing,
+confidence sampling, motion and loss modules, single-GPU optimization,
+evaluation, packaging and tests. The upstream Apache 2.0 license file is
+retained. The original batch of comparison trainers is excluded.
+
+External projects used or acknowledged:
+  DUSt3R and CroCo     https://github.com/naver/dust3r
+  gsplat               https://github.com/nerfstudio-project/gsplat
+  InstantSplat         https://github.com/NVlabs/InstantSplat
+  3D Gaussian Splatting https://github.com/graphdeco-inria/gaussian-splatting
+  PyPose               https://github.com/pypose/pypose
+  BAD-Gaussians        https://arxiv.org/abs/2403.11831
+  Event Double Integral (Pan et al., CVPR 2019)
+
+DUSt3R is an external dependency. Its source and model weights are not
+included. Consult the applicable upstream terms before use or distribution.
+This code license does not grant rights to redistribute scene assets,
+datasets, camera recordings or models.

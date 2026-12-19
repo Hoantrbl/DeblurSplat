@@ -1,0 +1,57 @@
+cff-version: 1.2.0
+message: "Please cite our IEEE Transactions on Multimedia article when using DeblurSplat."
+title: "DeblurSplat"
+type: software
+version: "1.0.0"
+repository-code: "https://github.com/Hoantrbl/DeblurSplat"
+authors:
+  - family-names: Li
+    given-names: Pengteng
+    affiliation: "Artificial Intelligence Thrust, The Hong Kong University of Science and Technology (Guangzhou), China"
+  - family-names: Song
+    given-names: Pinhao
+    affiliation: "KU Leuven, Belgium"
+  - family-names: Guo
+    given-names: Weiyu
+    affiliation: "Artificial Intelligence Thrust, The Hong Kong University of Science and Technology (Guangzhou), China"
+  - family-names: Yao
+    given-names: Huizai
+    affiliation: "Artificial Intelligence Thrust, The Hong Kong University of Science and Technology (Guangzhou), China"
+  - family-names: Lu
+    given-names: Yunfan
+    affiliation: "Artificial Intelligence Thrust, The Hong Kong University of Science and Technology (Guangzhou), China"
+  - family-names: Yu
+    given-names: F. Richard
+    affiliation: "Carleton University, Canada"
+  - family-names: Xiong
+    given-names: Hui
+    affiliation: "Artificial Intelligence Thrust, The Hong Kong University of Science and Technology (Guangzhou), China"
+preferred-citation:
+  type: article
+  title: "DeblurSplat: Traditional SfM-free 3D Gaussian Splatting with Event Camera for Robust Deblurring"
+  journal: "IEEE Transactions on Multimedia"
+  year: 2026
+  doi: "10.1109/TMM.2026.3712639"
+  url: "https://ieeexplore.ieee.org/abstract/document/11609895/"
+  authors:
+    - family-names: Li
+      given-names: Pengteng
+      affiliation: "Artificial Intelligence Thrust, The Hong Kong University of Science and Technology (Guangzhou), China"
+    - family-names: Song
+      given-names: Pinhao
+      affiliation: "KU Leuven, Belgium"
+    - family-names: Guo
+      given-names: Weiyu
+      affiliation: "Artificial Intelligence Thrust, The Hong Kong University of Science and Technology (Guangzhou), China"
+    - family-names: Yao
+      given-names: Huizai
+      affiliation: "Artificial Intelligence Thrust, The Hong Kong University of Science and Technology (Guangzhou), China"
+    - family-names: Lu
+      given-names: Yunfan
+      affiliation: "Artificial Intelligence Thrust, The Hong Kong University of Science and Technology (Guangzhou), China"
+    - family-names: Yu
+      given-names: F. Richard
+      affiliation: "Carleton University, Canada"
+    - family-names: Xiong
+      given-names: Hui
+      affiliation: "Artificial Intelligence Thrust, The Hong Kong University of Science and Technology (Guangzhou), China"
